@@ -1,0 +1,8 @@
+
+{
+  "name": "MediCell - Tienda de Celulares",
+  "description": "Aplicativo web profesional para la compra y venta de celulares nuevos y usados, con catálogo inteligente y panel de administración avanzado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
